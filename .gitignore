@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.vscode/
+runs/
+traffic_Data/
+models/**
+!models/yolo/
+!models/yolo/traffic_sign_yolo_improved/
+!models/yolo/traffic_sign_yolo_improved/weights/
+!models/yolo/traffic_sign_yolo_improved/weights/best.pt
+*.pt
+*.pth
+!models/yolo/traffic_sign_yolo_improved/weights/best.pt
+~$*.docx
+.ipynb_checkpoints/
